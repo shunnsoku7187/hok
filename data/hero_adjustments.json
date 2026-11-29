@@ -1,8 +1,8 @@
 {
   "source": "https://camp.honorofkings.com/h5/app/index.html#/adjustment-detail",
   "hero_count": 120,
-  "adjustment_count": 331,
-  "latest_version": "2026/08/14",
+  "adjustment_count": 343,
+  "latest_version": "2026/11/17",
   "heroes": [
     {
       "hero_id": 105,
@@ -755,6 +755,55 @@
       "hero_id": 112,
       "hero_name": "魯班7号",
       "adjustments": [
+        {
+          "seasonId": "16",
+          "seasonName": "S16",
+          "versionName": "2026/11/17",
+          "versionPublishTime": "2026-11-17T02:00:00Z",
+          "isCurrent": true,
+          "adjustContent": {
+            "shortDesc": "「数値強化」",
+            "desc": "",
+            "contentTag": {
+              "tagEnum": 4,
+              "text": "数値強化",
+              "fontColor": "c4ffb1",
+              "bgColor": "6dae58",
+              "fontColorH5": "#30B13A",
+              "bgColorH5": "#30B13A26"
+            },
+            "attribute": [
+              {
+                "type": 3,
+                "title": "火力制圧",
+                "attributeDesc": "ヒーローダメージ：\r\n調整前：65～130（+最大HPの4％）\r\n調整後：70～140（+最大HPの4.5％）",
+                "preEquipInfo": [],
+                "heroSkillInfo": {
+                  "skillId": 11200,
+                  "skillName": "火力制圧",
+                  "skillIcon": "https://camp.honorofkings.com/Global/Common/UGUI/SystemRes/902_HeroSkillIcon/11200.png",
+                  "skillDesc": "5回目の通常攻撃またはスキル発動後の通常攻撃が掃射となり、連続で貫通<color=#ff6600>ダメージ</color>を与える。",
+                  "skillIndex": 0,
+                  "skillIndexDesc": "パッシブ"
+                }
+              },
+              {
+                "type": 3,
+                "title": "シャークキャノン",
+                "attributeDesc": "基本ダメージ：\r\n調整前：450（スキルLv.ごとに+90）（+追加物理攻撃の100％）\r\n調整後：450（スキルLv.ごとに+90）（+追加物理攻撃の125％）",
+                "preEquipInfo": [],
+                "heroSkillInfo": {
+                  "skillId": 11230,
+                  "skillName": "シャークキャノン",
+                  "skillIcon": "https://camp.honorofkings.com/Global/Common/UGUI/SystemRes/902_HeroSkillIcon/11220.png",
+                  "skillDesc": "指定方向にロケットを発射し、近距離の敵に範囲<color=#ff6600>ダメージ</color>を与えて<color=#2dc6ff>ノックバック</color>する。",
+                  "skillIndex": 2,
+                  "skillIndexDesc": "スキル2"
+                }
+              }
+            ]
+          }
+        },
         {
           "seasonId": "15",
           "seasonName": "S15",
@@ -1911,6 +1960,83 @@
       "hero_name": "扁鵲",
       "adjustments": [
         {
+          "seasonId": "16",
+          "seasonName": "S16",
+          "versionName": "2026/11/17",
+          "versionPublishTime": "2026-11-17T02:00:00Z",
+          "isCurrent": true,
+          "adjustContent": {
+            "shortDesc": "「ヒーロー強化」",
+            "desc": "",
+            "contentTag": {
+              "tagEnum": 2,
+              "text": "制度レベルアップ",
+              "fontColor": "c4ffb1",
+              "bgColor": "6dae58",
+              "fontColorH5": "#30B13A",
+              "bgColorH5": "#30B13A26"
+            },
+            "attribute": [
+              {
+                "type": 3,
+                "title": "闇の医学",
+                "attributeDesc": "刻印付与中に与えたダメージに基づくHP回復を刻印終了時から即回復に変更\r\n通常攻撃によるスキル1と2のクールダウン短縮効果を、刻印を付与したターゲットから任意のユニットに変更\r\n基本ダメージ：\r\n調整前：400（スキルLv.ごとに+200）（+物理攻撃の90％）の物理ダメージを与える\r\n調整後：450（スキルLv.ごとに+225）（+追加物理攻撃の150％）の物理ダメージを与える\r\nHP回復：\r\n調整前：刻印付与中に与えたダメージの35％のHPを刻印終了時に回復\r\n調整後：刻印付与中に与えたダメージの12.5％（スキルLv.ごとに+6.25％）のHPを即座に回復する（非ヒーローユニットの場合は半減）\r\n通常攻撃被ダメージ軽減：\r\n調整前：発動中、敵ヒーローからの通常攻撃ダメージを50％軽減\r\n調整後：発動中、敵ヒーローからの通常攻撃ダメージを15％（スキルLv.ごとに+7.5％）軽減\r\nクールダウン短縮：\r\n調整前：通常攻撃が刻印を付与したユニットに命中すると、スキル1、2のクールダウンを1秒間短縮する\r\n調整後：通常攻撃が任意のユニットに命中すると、スキル1、2のクールダウンを10％短縮する",
+                "preEquipInfo": [],
+                "heroSkillInfo": {
+                  "skillId": 11900,
+                  "skillName": "闇の医学",
+                  "skillIcon": "https://camp.honorofkings.com/Global/Common/UGUI/SystemRes/902_HeroSkillIcon/11900.png",
+                  "skillDesc": "スキルで敵に毒の<color=#50c1eb>刻印</color>を付与して持続<color=#db70d0>ダメージ</color>を与え、同時に味方に回復の刻印を付与して持続的に味方のHPを<color=#6fc075>回復</color>する。撃破された味方を<color=#ffce49>復活</color>させることができる。",
+                  "skillIndex": 0,
+                  "skillIndexDesc": "パッシブ"
+                }
+              },
+              {
+                "type": 3,
+                "title": "死の霊薬",
+                "attributeDesc": "薬瓶が地面に落下した時に爆発ダメージを追加\r\n爆発ダメージ（追加）：170（スキルLv.ごとに+34）（+魔法攻撃の34％）\r\n毒薬の1秒ごとのダメージ：\r\n調整前：65（スキルLv.ごとに+13）（+魔法攻撃の14％）、持続時間4秒\r\n調整後：60（スキルLv.ごとに+12）（+魔法攻撃の12％）、持続時間4秒\r\n移動速度減少：\r\n調整前：30％、持続時間2秒\r\n調整後：30％（スキルLv.ごとに+6％）、持続時間0.75秒\r\n薬瓶のスタック間隔：\r\n調整前：12.5秒（スキルLv.ごとに-0.5秒）\r\n調整後：8.5秒。スキルLv.に応じて7秒まで短縮",
+                "preEquipInfo": [],
+                "heroSkillInfo": {
+                  "skillId": 11910,
+                  "skillName": "死の霊薬",
+                  "skillIcon": "https://camp.honorofkings.com/Global/Common/UGUI/SystemRes/902_HeroSkillIcon/11910.png",
+                  "skillDesc": "毒瓶を投げ、範囲内の敵に持続<color=#db70d0>ダメージ</color>を与えて<color=#50c1eb>移動速度を減少</color>させる。",
+                  "skillIndex": 1,
+                  "skillIndexDesc": "スキル1"
+                }
+              },
+              {
+                "type": 3,
+                "title": "禁忌の秘薬",
+                "attributeDesc": "スキルリワーク：毒球を放ち、最初に命中した敵に爆発ダメージを与えて2/3秒間ノックアップし、1.5秒後に再度ダメージを与える\r\n毒球が「死の霊薬」の範囲を通過するごとに効果が強化する（最大2回）。射程、飛行速度、爆発範囲が増加し、ダメージが25％増加する\r\n削除：味方への回復効果。なお、削除前の回復効果は65（スキルLv.ごとに+13）（+魔法攻撃の15％）\r\n1回目のダメージ：\r\n調整前：130（スキルLv.ごとに+26）（+魔法攻撃の30％）\r\n調整後：100（スキルLv.ごとに+20）（+魔法攻撃の20％）\r\n2回目のダメージ（追加）：150（スキルLv.ごとに+30）（+魔法攻撃の30％）\r\nクールダウン：\r\n調整前：5秒（スキルLv.ごとに-0.2秒）\r\n調整後：10秒（スキルLv.ごとに-0.4秒）",
+                "preEquipInfo": [],
+                "heroSkillInfo": {
+                  "skillId": 11920,
+                  "skillName": "禁忌の秘薬",
+                  "skillIcon": "https://camp.honorofkings.com/Global/Common/UGUI/SystemRes/902_HeroSkillIcon/11920.png",
+                  "skillDesc": "毒球を放って<color=#db70d0>ダメージ</color>を与え、敵を<color=#50c1eb>ノックアップ</color>する。毒球が毒薬エリアを通過すると効果が<color=#ffce49>強化</color>される。",
+                  "skillIndex": 2,
+                  "skillIndexDesc": "スキル2"
+                }
+              },
+              {
+                "type": 3,
+                "title": "生命の支配者",
+                "attributeDesc": "斬殺の追加：刻印起爆時にターゲットの残りHPが起爆ダメージ+毒の刻印の合計ダメージ（魔法防御適用前）未満の場合、斬殺できる（エピックモンスターには発動しない）\r\n起爆ダメージ：\r\n調整前：150（スキルLv.ごとに+75）（+魔法攻撃の40％）\r\n調整後：200（スキルLv.ごとに+100）（+魔法攻撃の40％）\r\nクールダウン：\r\n調整前：15秒（スキルLv.ごとに-1.5秒）\r\n調整後：20秒（スキルLv.ごとに-2秒）",
+                "preEquipInfo": [],
+                "heroSkillInfo": {
+                  "skillId": 11930,
+                  "skillName": "生命の支配者",
+                  "skillIcon": "https://camp.honorofkings.com/Global/Common/UGUI/SystemRes/902_HeroSkillIcon/11930.png",
+                  "skillDesc": "敵に<color=#db70d0>ダメージ</color>を与え、範囲内の味方を<color=#6fc075>回復</color>する。刻印1スタックごとに回復量とダメージが増加する。",
+                  "skillIndex": 3,
+                  "skillIndexDesc": "奥義"
+                }
+              }
+            ]
+          }
+        },
+        {
           "seasonId": "14",
           "seasonName": "S14",
           "versionName": "2026/03/26",
@@ -1937,7 +2063,7 @@
                   "skillId": 11910,
                   "skillName": "死の霊薬",
                   "skillIcon": "https://camp.honorofkings.com/Global/Common/UGUI/SystemRes/902_HeroSkillIcon/11910.png",
-                  "skillDesc": "指定位置に瓶を投げつけ、範囲内の敵に持続<color=#f264ff>ダメージ</color>を与えて<color=#2bc6ff>移動速度を減少</color>させる。\n「死の霊薬」は最大3スタックまで獲得できる。",
+                  "skillDesc": "毒瓶を投げ、範囲内の敵に持続<color=#db70d0>ダメージ</color>を与えて<color=#50c1eb>移動速度を減少</color>させる。",
                   "skillIndex": 1,
                   "skillIndexDesc": "スキル1"
                 }
@@ -1951,7 +2077,7 @@
                   "skillId": 11930,
                   "skillName": "生命の支配者",
                   "skillIcon": "https://camp.honorofkings.com/Global/Common/UGUI/SystemRes/902_HeroSkillIcon/11930.png",
-                  "skillDesc": "自身の周囲一定範囲内の敵に<color=#f264ff>ダメージ</color>を与え、味方ヒーローを<color=#6bc872>回復</color>する。\n刻印を起爆させ、1スタックごとに<color=#f264ff>ダメージ</color>と<color=#6bc872>回復</color>効果を増加させる。\n自身はより多くのHPを<color=#6bc872>回復</color>する。",
+                  "skillDesc": "敵に<color=#db70d0>ダメージ</color>を与え、範囲内の味方を<color=#6fc075>回復</color>する。刻印1スタックごとに回復量とダメージが増加する。",
                   "skillIndex": 3,
                   "skillIndexDesc": "奥義"
                 }
@@ -1979,14 +2105,14 @@
             "attribute": [
               {
                 "type": 3,
-                "title": "善悪診断",
+                "title": "禁忌の秘薬",
                 "attributeDesc": "基本ダメージ<br>調整前：100（スキルLv.ごとに+20）（+魔法攻撃の30％）<br>調整後：130（スキルLv.ごとに+26）（+魔法攻撃の30％）<br>基本回復<br>調整前：50（スキルLv.ごとに+10）（+魔法攻撃の15％）<br>調整後：65（スキルLv.ごとに+13）（+魔法攻撃の15％）",
                 "preEquipInfo": [],
                 "heroSkillInfo": {
                   "skillId": 11920,
-                  "skillName": "善悪診断",
+                  "skillName": "禁忌の秘薬",
                   "skillIcon": "https://camp.honorofkings.com/Global/Common/UGUI/SystemRes/902_HeroSkillIcon/11920.png",
-                  "skillDesc": "指定方向に薬瓶を投げつけ、ルート上の敵に<color=#f264ff>ダメージ</color>を与えて<color=#2bc6ff>刻印</color>を付与する。\nルート上の味方ヒーローと自身のHPを<color=#6bc872>回復</color>して<color=#6bc872>刻印</color>を付与する。",
+                  "skillDesc": "毒球を放って<color=#db70d0>ダメージ</color>を与え、敵を<color=#50c1eb>ノックアップ</color>する。毒球が毒薬エリアを通過すると効果が<color=#ffce49>強化</color>される。",
                   "skillIndex": 2,
                   "skillIndexDesc": "スキル2"
                 }
@@ -2021,7 +2147,7 @@
                   "skillId": 11900,
                   "skillName": "闇の医学",
                   "skillIcon": "https://camp.honorofkings.com/Global/Common/UGUI/SystemRes/902_HeroSkillIcon/11900.png",
-                  "skillDesc": "通常攻撃とスキルで敵にダメージを与えるごとに、ターゲットに刻印を付与（最大5スタックまで）し、1スタックごとに持続<color=#f264ff>ダメージ</color>を与える。\nスキル2と奥義は同時に自身と味方に刻印を付与（最大5スタックまで）し、1スタックごとに持続的にHPを<color=#6bc872>回復</color>する。",
+                  "skillDesc": "スキルで敵に毒の<color=#50c1eb>刻印</color>を付与して持続<color=#db70d0>ダメージ</color>を与え、同時に味方に回復の刻印を付与して持続的に味方のHPを<color=#6fc075>回復</color>する。撃破された味方を<color=#ffce49>復活</color>させることができる。",
                   "skillIndex": 0,
                   "skillIndexDesc": "パッシブ"
                 }
@@ -2035,21 +2161,21 @@
                   "skillId": 11910,
                   "skillName": "死の霊薬",
                   "skillIcon": "https://camp.honorofkings.com/Global/Common/UGUI/SystemRes/902_HeroSkillIcon/11910.png",
-                  "skillDesc": "指定位置に瓶を投げつけ、範囲内の敵に持続<color=#f264ff>ダメージ</color>を与えて<color=#2bc6ff>移動速度を減少</color>させる。\n「死の霊薬」は最大3スタックまで獲得できる。",
+                  "skillDesc": "毒瓶を投げ、範囲内の敵に持続<color=#db70d0>ダメージ</color>を与えて<color=#50c1eb>移動速度を減少</color>させる。",
                   "skillIndex": 1,
                   "skillIndexDesc": "スキル1"
                 }
               },
               {
                 "type": 3,
-                "title": "善悪診断",
+                "title": "禁忌の秘薬",
                 "attributeDesc": "クールダウン：<br>調整前：5秒<br>調整後：5秒（スキルLv.ごとに-0.2秒）",
                 "preEquipInfo": [],
                 "heroSkillInfo": {
                   "skillId": 11920,
-                  "skillName": "善悪診断",
+                  "skillName": "禁忌の秘薬",
                   "skillIcon": "https://camp.honorofkings.com/Global/Common/UGUI/SystemRes/902_HeroSkillIcon/11920.png",
-                  "skillDesc": "指定方向に薬瓶を投げつけ、ルート上の敵に<color=#f264ff>ダメージ</color>を与えて<color=#2bc6ff>刻印</color>を付与する。\nルート上の味方ヒーローと自身のHPを<color=#6bc872>回復</color>して<color=#6bc872>刻印</color>を付与する。",
+                  "skillDesc": "毒球を放って<color=#db70d0>ダメージ</color>を与え、敵を<color=#50c1eb>ノックアップ</color>する。毒球が毒薬エリアを通過すると効果が<color=#ffce49>強化</color>される。",
                   "skillIndex": 2,
                   "skillIndexDesc": "スキル2"
                 }
@@ -2063,7 +2189,7 @@
                   "skillId": 11930,
                   "skillName": "生命の支配者",
                   "skillIcon": "https://camp.honorofkings.com/Global/Common/UGUI/SystemRes/902_HeroSkillIcon/11930.png",
-                  "skillDesc": "自身の周囲一定範囲内の敵に<color=#f264ff>ダメージ</color>を与え、味方ヒーローを<color=#6bc872>回復</color>する。\n刻印を起爆させ、1スタックごとに<color=#f264ff>ダメージ</color>と<color=#6bc872>回復</color>効果を増加させる。\n自身はより多くのHPを<color=#6bc872>回復</color>する。",
+                  "skillDesc": "敵に<color=#db70d0>ダメージ</color>を与え、範囲内の味方を<color=#6fc075>回復</color>する。刻印1スタックごとに回復量とダメージが増加する。",
                   "skillIndex": 3,
                   "skillIndexDesc": "奥義"
                 }
@@ -5874,6 +6000,41 @@
       "hero_name": "韓信",
       "adjustments": [
         {
+          "seasonId": "16",
+          "seasonName": "S16",
+          "versionName": "2026/11/17",
+          "versionPublishTime": "2026-11-17T02:00:00Z",
+          "isCurrent": true,
+          "adjustContent": {
+            "shortDesc": "「数値強化」",
+            "desc": "",
+            "contentTag": {
+              "tagEnum": 4,
+              "text": "数値強化",
+              "fontColor": "c4ffb1",
+              "bgColor": "6dae58",
+              "fontColorH5": "#30B13A",
+              "bgColorH5": "#30B13A26"
+            },
+            "attribute": [
+              {
+                "type": 3,
+                "title": "国士無双",
+                "attributeDesc": "基本ダメージ：\r\n調整前：250（スキルLv.ごとに+125）（+追加物理攻撃の65％）\r\n調整後：270（スキルLv.ごとに+135）（+追加物理攻撃の85％）",
+                "preEquipInfo": [],
+                "heroSkillInfo": {
+                  "skillId": 15030,
+                  "skillName": "国士無双",
+                  "skillIcon": "https://camp.honorofkings.com/Global/Common/UGUI/SystemRes/902_HeroSkillIcon/10730.png",
+                  "skillDesc": "槍を4回振り回し、<color=#ffc834>スーパーアーマー</color>と<color=#6bc872>被ダメージ軽減</color>効果を獲得する。毎回<color=#ff6600>ダメージ</color>を与え、さらに4回目は追加で敵を<color=#2bc6ff>ノックアップ</color>する。",
+                  "skillIndex": 3,
+                  "skillIndexDesc": "奥義"
+                }
+              }
+            ]
+          }
+        },
+        {
           "seasonId": "14",
           "seasonName": "S14",
           "versionName": "2026/05/28",
@@ -8105,6 +8266,41 @@
       "hero_id": 171,
       "hero_name": "張飛",
       "adjustments": [
+        {
+          "seasonId": "16",
+          "seasonName": "S16",
+          "versionName": "2026/11/17",
+          "versionPublishTime": "2026-11-17T02:00:00Z",
+          "isCurrent": true,
+          "adjustContent": {
+            "shortDesc": "「数値強化」",
+            "desc": "",
+            "contentTag": {
+              "tagEnum": 4,
+              "text": "数値強化",
+              "fontColor": "c4ffb1",
+              "bgColor": "6dae58",
+              "fontColorH5": "#30B13A",
+              "bgColorH5": "#30B13A26"
+            },
+            "attribute": [
+              {
+                "type": 3,
+                "title": "魔族の護り",
+                "attributeDesc": "被ダメージ軽減：\r\n調整前：650（スキルLv.ごとに+125）（+追加HPの13％）\r\n調整後：700（スキルLv.ごとに+140）（+追加HPの13％）",
+                "preEquipInfo": [],
+                "heroSkillInfo": {
+                  "skillId": 17120,
+                  "skillName": "魔族の護り",
+                  "skillIcon": "https://camp.honorofkings.com/Global/Common/UGUI/SystemRes/902_HeroSkillIcon/17120.png",
+                  "skillDesc": "指定の位置に<color=#6bc872>ジャンプ</color>し、付近の味方ヒーローに<color=#6bc872>シールド</color>を付与する。\n<color=#4f6f95>味方ヒーローにシールドを1つ提供するごとに追加で狂気を獲得できる。</color>",
+                  "skillIndex": 2,
+                  "skillIndexDesc": "スキル2"
+                }
+              }
+            ]
+          }
+        },
         {
           "seasonId": "14",
           "seasonName": "S14",
@@ -12517,7 +12713,43 @@
     {
       "hero_id": 509,
       "hero_name": "イージス",
-      "adjustments": []
+      "adjustments": [
+        {
+          "seasonId": "16",
+          "seasonName": "S16",
+          "versionName": "2026/11/17",
+          "versionPublishTime": "2026-11-17T02:00:00Z",
+          "isCurrent": true,
+          "adjustContent": {
+            "shortDesc": "「数値強化」",
+            "desc": "",
+            "contentTag": {
+              "tagEnum": 4,
+              "text": "数値強化",
+              "fontColor": "c4ffb1",
+              "bgColor": "6dae58",
+              "fontColorH5": "#30B13A",
+              "bgColorH5": "#30B13A26"
+            },
+            "attribute": [
+              {
+                "type": 3,
+                "title": "無双要塞",
+                "attributeDesc": "シールド総量：\r\n調整前：900（スキルLv.ごとに+180）（+追加HPの18％）\r\n調整後：1000（スキルLv.ごとに+200）（+追加HPの19％）",
+                "preEquipInfo": [],
+                "heroSkillInfo": {
+                  "skillId": 50911,
+                  "skillName": "無双要塞",
+                  "skillIcon": "https://camp.honorofkings.com/Global/Common/UGUI/SystemRes/902_HeroSkillIcon/50911.png",
+                  "skillDesc": "味方ヒーローを選択：突進してターゲットを<color=#f3b74a>防御</color>し、双方に<color=#6fc075>シールド</color>を付与する。発動中の移動は味方が操作する。\n味方タワー/敵・味方タワーの廃墟を選択：タワーと一体化して砲台となり、そのタワーに<color=#6fc075>シールド</color>を付与する。発動中は<color=#f3b74a>ターゲット不可状態</color>になり、1秒ごとに自身とタワーのHPを<color=#6fc075>回復</color>する。",
+                  "skillIndex": 1,
+                  "skillIndexDesc": "スキル1"
+                }
+              }
+            ]
+          }
+        }
+      ]
     },
     {
       "hero_id": 510,
@@ -13259,7 +13491,71 @@
     {
       "hero_id": 521,
       "hero_name": "溟月",
-      "adjustments": []
+      "adjustments": [
+        {
+          "seasonId": "16",
+          "seasonName": "S16",
+          "versionName": "2026/11/17",
+          "versionPublishTime": "2026-11-17T02:00:00Z",
+          "isCurrent": true,
+          "adjustContent": {
+            "shortDesc": "「ヒーロー強化」",
+            "desc": "",
+            "contentTag": {
+              "tagEnum": 2,
+              "text": "制度レベルアップ",
+              "fontColor": "c4ffb1",
+              "bgColor": "6dae58",
+              "fontColorH5": "#30B13A",
+              "bgColorH5": "#30B13A26"
+            },
+            "attribute": [
+              {
+                "type": 3,
+                "title": "駿足",
+                "attributeDesc": "移動速度減少効果を追加。命中すると移動速度を減少する（スタック可能）。幻境内で跳ね返った場合は減少しない\r\n幻境内での跳ね返りを追加：幻境の境界に接触すると跳ね返り、敵ターゲットもしくは自身に命中すると消失する（自身に命中した場合はHPを回復）。命中するまで跳ね返り続け、幻境終了時に消失する\r\n移動速度減少：\r\n追加：7.5％（スキルLv.ごとに+1.5％）、スタック可能\r\n基本ダメージ：\r\n調整前：350（スキルLv.ごとに+70）（+魔法攻撃の75％）\r\n調整後：325（スキルLv.ごとに+65）（+魔法攻撃の65％）\r\n確定ダメージ：\r\n調整前：100（スキルLv.ごとに+20）（+魔法攻撃の22％）\r\n調整後：75（スキルLv.ごとに+14）（+魔法攻撃の14％）\r\n幻境内での跳ね返り時ダメージ：\r\nスキル1が幻境の境界に命中して跳ね返る、またはスキルの射程範囲外の場合、敵に33％のダメージを与える\r\n幻境内の跳ね返りによるHP回復：\r\n自身に命中するとHPを200（スキルLv.ごとに+40）（+追加HPの3％）回復する",
+                "preEquipInfo": [],
+                "heroSkillInfo": {
+                  "skillId": 52110,
+                  "skillName": "駿足",
+                  "skillIcon": "https://camp.honorofkings.com/Global/Common/UGUI/SystemRes/902_HeroSkillIcon/52110.png",
+                  "skillDesc": "前方に月光を放って<color=#db70d0>ダメージ</color>を与えて<color=#50c1eb>移動速度を減少</color>させる。ターゲットに<color=#50c1eb>刻印</color>を付与している場合、追加<color=#d9d9d9>ダメージ</color>を与える。",
+                  "skillIndex": 1,
+                  "skillIndexDesc": "スキル1"
+                }
+              },
+              {
+                "type": 3,
+                "title": "流光",
+                "attributeDesc": "オーブによるダメージ（1つ目）：\r\n調整前：120（スキルLv.ごとに+24）（+魔法攻撃の22％）\r\n調整後：115（スキルLv.ごとに+23）（+魔法攻撃の23％）\r\nオーブによるダメージ（2～3つ目）：\r\n調整前：60（スキルLv.ごとに+12）（+魔法攻撃の11％）\r\n調整後：50（スキルLv.ごとに+10）（+魔法攻撃の10％）",
+                "preEquipInfo": [],
+                "heroSkillInfo": {
+                  "skillId": 52121,
+                  "skillName": "流光",
+                  "skillIcon": "https://camp.honorofkings.com/Global/Common/UGUI/SystemRes/902_HeroSkillIcon/52121.png",
+                  "skillDesc": "オーブを放って<color=#db70d0>ダメージ</color>を与え、<color=#6fc075>シールド</color>を獲得して<color=#6fc075>移動速度が増加</color>する。ターゲットに<color=#50c1eb>刻印</color>を付与している場合、追加で<color=#db70d0>ダメージ</color>を与えて<color=#50c1eb>スタン</color>させる。",
+                  "skillIndex": 2,
+                  "skillIndexDesc": "スキル2"
+                }
+              },
+              {
+                "type": 3,
+                "title": "幻海の月",
+                "attributeDesc": "被ダメージ軽減：\r\n調整前：50％（スキルLv.ごとに+10％）\r\n調整後：30％（スキルLv.ごとに+15％）\r\nシールド：\r\n調整前：300（スキルLv.ごとに+240）（+魔法攻撃の70％）\r\n調整後：470（スキルLv.ごとに+235）（+追加HPの7％）\r\nクールダウン短縮：\r\n調整前：50％\r\n調整後：60％",
+                "preEquipInfo": [],
+                "heroSkillInfo": {
+                  "skillId": 52130,
+                  "skillName": "幻海の月",
+                  "skillIcon": "https://camp.honorofkings.com/Global/Common/UGUI/SystemRes/902_HeroSkillIcon/52130.png",
+                  "skillDesc": "ヒーロー1体とリンクする。発動中は<color=#6fc075>シールド</color>を獲得し、一定時間経過後にターゲットと共に<color=#ffce49>幻境</color>に入る。幻境内ではスキルの<color=#6fc075>クールダウンが短縮</color>する。",
+                  "skillIndex": 3,
+                  "skillIndexDesc": "奥義"
+                }
+              }
+            ]
+          }
+        }
+      ]
     },
     {
       "hero_id": 522,
@@ -14934,6 +15230,153 @@
       "hero_name": "ルアンナ",
       "adjustments": [
         {
+          "seasonId": "16",
+          "seasonName": "S16",
+          "versionName": "2026/11/17",
+          "versionPublishTime": "2026-11-17T02:00:00Z",
+          "isCurrent": true,
+          "adjustContent": {
+            "shortDesc": "「数値調整」",
+            "desc": "",
+            "contentTag": {
+              "tagEnum": 6,
+              "text": "数値調整",
+              "fontColor": "e3f3ff",
+              "bgColor": "5ca9e3",
+              "fontColorH5": "#0DAFEB",
+              "bgColorH5": "#0DAFEB26"
+            },
+            "attribute": [
+              {
+                "type": 3,
+                "title": "血潮の牙",
+                "attributeDesc": "基本ダメージ：\r\n調整前：35（スキルLv.ごとに+7）（+物理攻撃の15％）\r\n調整後：30（スキルLv.ごとに+6）（+物理攻撃の14％）",
+                "preEquipInfo": [],
+                "heroSkillInfo": {
+                  "skillId": 54711,
+                  "skillName": "血潮の牙",
+                  "skillIcon": "https://camp.honorofkings.com/Global/Common/UGUI/SystemRes/902_HeroSkillIcon/54710.png",
+                  "skillDesc": "円月刀を1つ呼び出し、<color=#6fc075>移動速度が増加</color>する。効果持続中は壁を素早く<color=#ffce49>飛び越える</color>ことができる。",
+                  "skillIndex": 1,
+                  "skillIndexDesc": "スキル1"
+                }
+              },
+              {
+                "type": 3,
+                "title": "スネイク・キス",
+                "attributeDesc": "基本ダメージ：\r\n調整前：450（スキルLv.ごとに+90）（+追加物理攻撃の140％）\r\n調整後：400（スキルLv.ごとに+80）（+追加物理攻撃の130％）",
+                "preEquipInfo": [],
+                "heroSkillInfo": {
+                  "skillId": 54723,
+                  "skillName": "スネイク・キス",
+                  "skillIcon": "https://camp.honorofkings.com/Global/Common/UGUI/SystemRes/902_HeroSkillIcon/54720.png",
+                  "skillDesc": "指定位置にファイヤースネイクを召喚する。ファイヤースネイクは自身に向かって突進し、ルート上の敵に<color=#db70d0>ダメージ</color>を与えて<color=#50c1eb>移動速度を減少</color>させ、わずかに<color=#50c1eb>引き寄せる</color>。\n円月刀を所有している場合は追加で敵に<color=#fa863a>ダメージ</color>を与え、所有していない場合はこのスキルのクールダウンが短縮される。",
+                  "skillIndex": 2,
+                  "skillIndexDesc": "スキル2"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "seasonId": "16",
+          "seasonName": "S16",
+          "versionName": "2026/09/23",
+          "versionPublishTime": "2026-09-23T01:00:00Z",
+          "isCurrent": false,
+          "adjustContent": {
+            "shortDesc": "「ビジュアルの最適化」",
+            "desc": "",
+            "contentTag": {
+              "tagEnum": 2,
+              "text": "制度レベルアップ",
+              "fontColor": "c4ffb1",
+              "bgColor": "6dae58",
+              "fontColorH5": "#30B13A",
+              "bgColorH5": "#30B13A26"
+            },
+            "attribute": [
+              {
+                "type": 1,
+                "title": "",
+                "attributeDesc": "スキル1の壁越えのアニメーションを最適化し、壁降りの着地地点を示すエフェクトを追加\r\nエフェクトと効果音を最適化",
+                "preEquipInfo": [],
+                "heroSkillInfo": null
+              },
+              {
+                "type": 1,
+                "title": "",
+                "attributeDesc": "ヒーローの基本クリティカル効果：200％→185％",
+                "preEquipInfo": [],
+                "heroSkillInfo": null
+              }
+            ]
+          }
+        },
+        {
+          "seasonId": "15",
+          "seasonName": "S15",
+          "versionName": "2026/09/10",
+          "versionPublishTime": "2026-09-10T08:52:04Z",
+          "isCurrent": false,
+          "adjustContent": {
+            "shortDesc": "「数値強化」",
+            "desc": "",
+            "contentTag": {
+              "tagEnum": 4,
+              "text": "数値強化",
+              "fontColor": "c4ffb1",
+              "bgColor": "6dae58",
+              "fontColorH5": "#30B13A",
+              "bgColorH5": "#30B13A26"
+            },
+            "attribute": [
+              {
+                "type": 3,
+                "title": "血潮の牙",
+                "attributeDesc": "基本ダメージ：\r\n調整前：30（スキルLv.ごとに+6）（+物理攻撃の12％）\r\n調整後：35（スキルLv.ごとに+7）（+物理攻撃の15％）\r\n円月刀による断斬のクールダウン短縮：\r\n調整前：0.15秒\r\n調整後：0.15秒～0.12秒",
+                "preEquipInfo": [],
+                "heroSkillInfo": {
+                  "skillId": 54711,
+                  "skillName": "血潮の牙",
+                  "skillIcon": "https://camp.honorofkings.com/Global/Common/UGUI/SystemRes/902_HeroSkillIcon/54710.png",
+                  "skillDesc": "円月刀を1つ呼び出し、<color=#6fc075>移動速度が増加</color>する。効果持続中は壁を素早く<color=#ffce49>飛び越える</color>ことができる。",
+                  "skillIndex": 1,
+                  "skillIndexDesc": "スキル1"
+                }
+              },
+              {
+                "type": 3,
+                "title": "スネイク・キス",
+                "attributeDesc": "クールダウン：\r\n調整前：10秒（スキルLv.ごとに-0.4秒）\r\n調整後：8秒（スキルLv.ごとに-0.3秒）\r\nスキル消費：\r\n調整前：40\r\n調整後：35\r\n基本ダメージ：\r\n調整前：350（スキルLv.ごとに+70）（+追加物理攻撃の100％）\r\n調整後：450（スキルLv.ごとに+90）（+追加物理攻撃の140％）",
+                "preEquipInfo": [],
+                "heroSkillInfo": {
+                  "skillId": 54723,
+                  "skillName": "スネイク・キス",
+                  "skillIcon": "https://camp.honorofkings.com/Global/Common/UGUI/SystemRes/902_HeroSkillIcon/54720.png",
+                  "skillDesc": "指定位置にファイヤースネイクを召喚する。ファイヤースネイクは自身に向かって突進し、ルート上の敵に<color=#db70d0>ダメージ</color>を与えて<color=#50c1eb>移動速度を減少</color>させ、わずかに<color=#50c1eb>引き寄せる</color>。\n円月刀を所有している場合は追加で敵に<color=#fa863a>ダメージ</color>を与え、所有していない場合はこのスキルのクールダウンが短縮される。",
+                  "skillIndex": 2,
+                  "skillIndexDesc": "スキル2"
+                }
+              },
+              {
+                "type": 3,
+                "title": "ブレージング・グレア",
+                "attributeDesc": "クールダウン：\r\n調整前：60秒（スキルLv.ごとに-6秒）\r\n調整後：50秒（スキルLv.ごとに-5秒）\r\n範囲ダメージ：\r\n調整前：150（スキルLv.ごとに+75）（+追加物理攻撃の45％）\r\n調整後：150（スキルLv.ごとに+75）（+追加物理攻撃の48％）",
+                "preEquipInfo": [],
+                "heroSkillInfo": {
+                  "skillId": 54735,
+                  "skillName": "ブレージング・グレア",
+                  "skillIcon": "https://camp.honorofkings.com/Global/Common/UGUI/SystemRes/902_HeroSkillIcon/54730.png",
+                  "skillDesc": "指定方向にファイヤースネイクを放ち、ルート上の敵に<color=#db70d0>ダメージ</color>を与え<color=#ffce49>盲目</color>効果を付与し、円月刀を1つ呼び出して自身を強化する。\n強化中、敵にダメージを与えるとエネルギーを蓄積し、上限に達すると範囲<color=#db70d0>ダメージ</color>を与えて<color=#50c1eb>ノックアップ</color>する。",
+                  "skillIndex": 3,
+                  "skillIndexDesc": "奥義"
+                }
+              }
+            ]
+          }
+        },
+        {
           "seasonId": "15",
           "seasonName": "S15",
           "versionName": "2026/08/14",
@@ -15018,6 +15461,90 @@
           }
         },
         {
+          "seasonId": "15",
+          "seasonName": "S15",
+          "versionName": "2026/08/13",
+          "versionPublishTime": "2026-08-13T15:09:00Z",
+          "isCurrent": false,
+          "adjustContent": {
+            "shortDesc": "スキルダメージ強化",
+            "desc": "",
+            "contentTag": {
+              "tagEnum": 2,
+              "text": "制度レベルアップ",
+              "fontColor": "c4ffb1",
+              "bgColor": "6dae58",
+              "fontColorH5": "#30B13A",
+              "bgColorH5": "#30B13A26"
+            },
+            "attribute": [
+              {
+                "type": 3,
+                "title": "",
+                "attributeDesc": "基本HP：<br>調整前：3204<br>調整後：3304",
+                "preEquipInfo": [],
+                "heroSkillInfo": null
+              },
+              {
+                "type": 3,
+                "title": "蛇炎の使者",
+                "attributeDesc": "追加効果：<br>スキルを発動すると攻撃速度が3秒間、5%～10%増加する（最大3スタックまで）<br>効果調整：<br>調整前：円月刀にスキル効果の30％を付与<br>調整後：円月刀の断斬3回で通常攻撃1回とみなし、断斬したターゲットの視界を獲得し、メインターゲット以外の敵に50％のダメージを与える",
+                "preEquipInfo": [],
+                "heroSkillInfo": {
+                  "skillId": 54700,
+                  "skillName": "蛇炎の使者",
+                  "skillIcon": "https://camp.honorofkings.com/Global/Common/UGUI/SystemRes/902_HeroSkillIcon/54700.png",
+                  "skillDesc": "通常攻撃時に円月刀で敵を断斬し、スキルを発動するごとに攻撃速度が増加する。",
+                  "skillIndex": 0,
+                  "skillIndexDesc": "パッシブ"
+                }
+              },
+              {
+                "type": 3,
+                "title": "血潮の牙",
+                "attributeDesc": "追加効果：<br>壁を飛び越えた後、移動速度が200増加する（0.6秒かけて持続的に減少）<br>効果調整：<br>円月刀の断斬速度がレベルに応じた増加から攻撃速度に応じた増加に変更<br>効果調整：<br>円月刀による断斬後、「血潮の牙」のクールダウンを0.15秒短縮する効果を削除<br>円月刀持続時間：<br>調整前：6秒<br>調整後：5秒<br>移動速度減少：<br>調整前：2秒<br>調整後：1.5秒<br>移動速度増加：<br>調整前：45％（スキルLv.ごとに+9％）<br>調整後：60（スキルLv.ごとに+12）<br>基本ダメージ：<br>調整前：40（スキルLv.ごとに+8）（+物理攻撃の20％）<br>調整後：30（スキルLv.ごとに+6）（+物理攻撃の12％）<br>クールダウン：<br>調整前：12.5秒（スキルLv.ごとに-0.5秒）<br>調整後：10秒（スキルLv.ごとに-0.4秒）",
+                "preEquipInfo": [],
+                "heroSkillInfo": {
+                  "skillId": 54711,
+                  "skillName": "血潮の牙",
+                  "skillIcon": "https://camp.honorofkings.com/Global/Common/UGUI/SystemRes/902_HeroSkillIcon/54710.png",
+                  "skillDesc": "円月刀を1つ呼び出し、<color=#6fc075>移動速度が増加</color>する。効果持続中は壁を素早く<color=#ffce49>飛び越える</color>ことができる。",
+                  "skillIndex": 1,
+                  "skillIndexDesc": "スキル1"
+                }
+              },
+              {
+                "type": 3,
+                "title": "スネイク・キス",
+                "attributeDesc": "追加効果：<br>敵を引き寄せる<br>基本ダメージ：<br>調整前：320（スキルLv.ごとに+64）（+追加物理攻撃の80％）<br>調整後：350（スキルLv.ごとに+70）（+追加物理攻撃の100％）<br>クールダウン短縮：<br>調整前：50％<br>調整後：25％（スキルLv.ごとに+5％）",
+                "preEquipInfo": [],
+                "heroSkillInfo": {
+                  "skillId": 54723,
+                  "skillName": "スネイク・キス",
+                  "skillIcon": "https://camp.honorofkings.com/Global/Common/UGUI/SystemRes/902_HeroSkillIcon/54720.png",
+                  "skillDesc": "指定位置にファイヤースネイクを召喚する。ファイヤースネイクは自身に向かって突進し、ルート上の敵に<color=#db70d0>ダメージ</color>を与えて<color=#50c1eb>移動速度を減少</color>させ、わずかに<color=#50c1eb>引き寄せる</color>。\n円月刀を所有している場合は追加で敵に<color=#fa863a>ダメージ</color>を与え、所有していない場合はこのスキルのクールダウンが短縮される。",
+                  "skillIndex": 2,
+                  "skillIndexDesc": "スキル2"
+                }
+              },
+              {
+                "type": 3,
+                "title": "ブレージング・グレア",
+                "attributeDesc": "調整前：50秒（スキルLv.ごとに-5秒）<br>調整後：60秒（スキルLv.ごとに-6秒）<br>基本ダメージ：<br>調整前：480（スキルLv.ごとに+96）（+追加物理攻撃の120％）<br>調整後：450（スキルLv.ごとに+225）（+追加物理攻撃の140％）<br>火の雨ダメージ：<br>調整前：240（スキルLv.ごとに+120）（+追加物理攻撃の60％）<br>調整後：150（スキルLv.ごとに+75）（+追加物理攻撃の45％）<br>盲目効果持続時間：<br>調整前：2秒<br>調整後：1.5秒",
+                "preEquipInfo": [],
+                "heroSkillInfo": {
+                  "skillId": 54735,
+                  "skillName": "ブレージング・グレア",
+                  "skillIcon": "https://camp.honorofkings.com/Global/Common/UGUI/SystemRes/902_HeroSkillIcon/54730.png",
+                  "skillDesc": "指定方向にファイヤースネイクを放ち、ルート上の敵に<color=#db70d0>ダメージ</color>を与え<color=#ffce49>盲目</color>効果を付与し、円月刀を1つ呼び出して自身を強化する。\n強化中、敵にダメージを与えるとエネルギーを蓄積し、上限に達すると範囲<color=#db70d0>ダメージ</color>を与えて<color=#50c1eb>ノックアップ</color>する。",
+                  "skillIndex": 3,
+                  "skillIndexDesc": "奥義"
+                }
+              }
+            ]
+          }
+        },
+        {
           "seasonId": "14",
           "seasonName": "S14",
           "versionName": "2026/03/11",
@@ -15044,7 +15571,7 @@
                   "skillId": 54711,
                   "skillName": "血潮の牙",
                   "skillIcon": "https://camp.honorofkings.com/Global/Common/UGUI/SystemRes/902_HeroSkillIcon/54710.png",
-                  "skillDesc": "円月刀を1つ呼び出すと、<color=#6fc075>移動速度が増加</color>する。発動中は壁を素早く<color=#ffce49>飛び越える</color>ことができる。",
+                  "skillDesc": "円月刀を1つ呼び出し、<color=#6fc075>移動速度が増加</color>する。効果持続中は壁を素早く<color=#ffce49>飛び越える</color>ことができる。",
                   "skillIndex": 1,
                   "skillIndexDesc": "スキル1"
                 }
@@ -15058,7 +15585,7 @@
                   "skillId": 54723,
                   "skillName": "スネイク・キス",
                   "skillIcon": "https://camp.honorofkings.com/Global/Common/UGUI/SystemRes/902_HeroSkillIcon/54720.png",
-                  "skillDesc": "指定位置にファイヤースネイクを召喚する。ファイヤースネイクは自身に向かって突進し、ルート上の敵に<color=#db70d0>ダメージ</color>を与えて<color=#50c1eb>移動速度を減少</color>させる。\n円月刀を所有している場合は追加で敵に<color=#fa863a>ダメージ</color>を与え、所有していない場合はこのスキルのクールダウンが短縮される。",
+                  "skillDesc": "指定位置にファイヤースネイクを召喚する。ファイヤースネイクは自身に向かって突進し、ルート上の敵に<color=#db70d0>ダメージ</color>を与えて<color=#50c1eb>移動速度を減少</color>させ、わずかに<color=#50c1eb>引き寄せる</color>。\n円月刀を所有している場合は追加で敵に<color=#fa863a>ダメージ</color>を与え、所有していない場合はこのスキルのクールダウンが短縮される。",
                   "skillIndex": 2,
                   "skillIndexDesc": "スキル2"
                 }
@@ -15107,7 +15634,7 @@
                   "skillId": 54711,
                   "skillName": "血潮の牙",
                   "skillIcon": "https://camp.honorofkings.com/Global/Common/UGUI/SystemRes/902_HeroSkillIcon/54710.png",
-                  "skillDesc": "円月刀を1つ呼び出すと、<color=#6fc075>移動速度が増加</color>する。発動中は壁を素早く<color=#ffce49>飛び越える</color>ことができる。",
+                  "skillDesc": "円月刀を1つ呼び出し、<color=#6fc075>移動速度が増加</color>する。効果持続中は壁を素早く<color=#ffce49>飛び越える</color>ことができる。",
                   "skillIndex": 1,
                   "skillIndexDesc": "スキル1"
                 }
@@ -15156,7 +15683,7 @@
                   "skillId": 54711,
                   "skillName": "血潮の牙",
                   "skillIcon": "https://camp.honorofkings.com/Global/Common/UGUI/SystemRes/902_HeroSkillIcon/54710.png",
-                  "skillDesc": "円月刀を1つ呼び出すと、<color=#6fc075>移動速度が増加</color>する。発動中は壁を素早く<color=#ffce49>飛び越える</color>ことができる。",
+                  "skillDesc": "円月刀を1つ呼び出し、<color=#6fc075>移動速度が増加</color>する。効果持続中は壁を素早く<color=#ffce49>飛び越える</color>ことができる。",
                   "skillIndex": 1,
                   "skillIndexDesc": "スキル1"
                 }
@@ -15170,7 +15697,7 @@
                   "skillId": 54723,
                   "skillName": "スネイク・キス",
                   "skillIcon": "https://camp.honorofkings.com/Global/Common/UGUI/SystemRes/902_HeroSkillIcon/54720.png",
-                  "skillDesc": "指定位置にファイヤースネイクを召喚する。ファイヤースネイクは自身に向かって突進し、ルート上の敵に<color=#db70d0>ダメージ</color>を与えて<color=#50c1eb>移動速度を減少</color>させる。\n円月刀を所有している場合は追加で敵に<color=#fa863a>ダメージ</color>を与え、所有していない場合はこのスキルのクールダウンが短縮される。",
+                  "skillDesc": "指定位置にファイヤースネイクを召喚する。ファイヤースネイクは自身に向かって突進し、ルート上の敵に<color=#db70d0>ダメージ</color>を与えて<color=#50c1eb>移動速度を減少</color>させ、わずかに<color=#50c1eb>引き寄せる</color>。\n円月刀を所有している場合は追加で敵に<color=#fa863a>ダメージ</color>を与え、所有していない場合はこのスキルのクールダウンが短縮される。",
                   "skillIndex": 2,
                   "skillIndexDesc": "スキル2"
                 }
@@ -15247,7 +15774,7 @@
                   "skillId": 54711,
                   "skillName": "血潮の牙",
                   "skillIcon": "https://camp.honorofkings.com/Global/Common/UGUI/SystemRes/902_HeroSkillIcon/54710.png",
-                  "skillDesc": "円月刀を1つ呼び出すと、<color=#6fc075>移動速度が増加</color>する。発動中は壁を素早く<color=#ffce49>飛び越える</color>ことができる。",
+                  "skillDesc": "円月刀を1つ呼び出し、<color=#6fc075>移動速度が増加</color>する。効果持続中は壁を素早く<color=#ffce49>飛び越える</color>ことができる。",
                   "skillIndex": 1,
                   "skillIndexDesc": "スキル1"
                 }
@@ -15261,7 +15788,7 @@
                   "skillId": 54723,
                   "skillName": "スネイク・キス",
                   "skillIcon": "https://camp.honorofkings.com/Global/Common/UGUI/SystemRes/902_HeroSkillIcon/54720.png",
-                  "skillDesc": "指定位置にファイヤースネイクを召喚する。ファイヤースネイクは自身に向かって突進し、ルート上の敵に<color=#db70d0>ダメージ</color>を与えて<color=#50c1eb>移動速度を減少</color>させる。\n円月刀を所有している場合は追加で敵に<color=#fa863a>ダメージ</color>を与え、所有していない場合はこのスキルのクールダウンが短縮される。",
+                  "skillDesc": "指定位置にファイヤースネイクを召喚する。ファイヤースネイクは自身に向かって突進し、ルート上の敵に<color=#db70d0>ダメージ</color>を与えて<color=#50c1eb>移動速度を減少</color>させ、わずかに<color=#50c1eb>引き寄せる</color>。\n円月刀を所有している場合は追加で敵に<color=#fa863a>ダメージ</color>を与え、所有していない場合はこのスキルのクールダウンが短縮される。",
                   "skillIndex": 2,
                   "skillIndexDesc": "スキル2"
                 }
@@ -15877,7 +16404,43 @@
     {
       "hero_id": 585,
       "hero_name": "元流の子（サポート）",
-      "adjustments": []
+      "adjustments": [
+        {
+          "seasonId": "16",
+          "seasonName": "S16",
+          "versionName": "2026/11/17",
+          "versionPublishTime": "2026-11-17T02:00:00Z",
+          "isCurrent": true,
+          "adjustContent": {
+            "shortDesc": "「数値調整」",
+            "desc": "",
+            "contentTag": {
+              "tagEnum": 6,
+              "text": "数値調整",
+              "fontColor": "e3f3ff",
+              "bgColor": "5ca9e3",
+              "fontColorH5": "#0DAFEB",
+              "bgColorH5": "#0DAFEB26"
+            },
+            "attribute": [
+              {
+                "type": 3,
+                "title": "琴線残鳴",
+                "attributeDesc": "基本ダメージ：\r\n調整前：92（スキルLv.ごとに+46）（+魔法攻撃の14％）\r\n調整後：88（スキルLv.ごとに+44）（+魔法攻撃の13％）",
+                "preEquipInfo": [],
+                "heroSkillInfo": {
+                  "skillId": 58520,
+                  "skillName": "琴線残鳴",
+                  "skillIcon": "https://camp.honorofkings.com/Global/Common/UGUI/SystemRes/902_HeroSkillIcon/58530.png",
+                  "skillDesc": "<color=#6fc075>移動速度が増加</color>し、指定方向に音波を放つ。命中時に自身のHPを<color=#6fc075>回復</color>する。\n敵に命中時：<color=#db70d0>ダメージ</color>を与える。\n味方に命中時：味方のHPを<color=#6fc075>回復</color>する。\n壁に命中時：跳ね返って新たな音波が発生する。\n<color=#4f6f95>「流」を5スタック消費すると、追加で「琴線残鳴」を発動できる。</color>",
+                  "skillIndex": 3,
+                  "skillIndexDesc": "奥義"
+                }
+              }
+            ]
+          }
+        }
+      ]
     },
     {
       "hero_id": 631,
@@ -15935,6 +16498,69 @@
       "hero_name": "バタフライ",
       "adjustments": [
         {
+          "seasonId": "16",
+          "seasonName": "S16",
+          "versionName": "2026/11/17",
+          "versionPublishTime": "2026-11-17T02:00:00Z",
+          "isCurrent": true,
+          "adjustContent": {
+            "shortDesc": "「ヒーロー強化」",
+            "desc": "",
+            "contentTag": {
+              "tagEnum": 2,
+              "text": "制度レベルアップ",
+              "fontColor": "c4ffb1",
+              "bgColor": "6dae58",
+              "fontColorH5": "#30B13A",
+              "bgColorH5": "#30B13A26"
+            },
+            "attribute": [
+              {
+                "type": 3,
+                "title": "旋風刃",
+                "attributeDesc": "複数ターゲットへのダメージ増加を分かりやすく：ターゲット1体に命中するたびに刀影を1つ生成し、再度25％の物理ダメージを与える\r\nシールド：\r\n調整前：250（スキルLv.ごとに+50）（+物理攻撃の75％）\r\n調整後：525（スキルLv.ごとに+105）（+追加HPの8％）\r\n移動速度増加：\r\n調整前：50％（持続的に減少）\r\n調整後：移動速度が140（スキルLv.ごとに+28）増加（最大2スタック）\r\n基本ダメージ：\r\n調整前：240（スキルLv.ごとに+44）（+物理攻撃の70％）の物理ダメージを与える\r\n調整後：340（スキルLv.ごとに+68）（+追加物理攻撃の110％）の物理ダメージを与える",
+                "preEquipInfo": [],
+                "heroSkillInfo": {
+                  "skillId": 64610,
+                  "skillName": "旋風刃",
+                  "skillIcon": "https://camp.honorofkings.com/Global/Common/UGUI/SystemRes/902_HeroSkillIcon/64610.png",
+                  "skillDesc": "周囲に<color=#fa863a>ダメージ</color>を与える。さらに<color=#6fc075>シールド</color>を獲得し、その間<color=#6fc075>移動速度が増加</color>する。",
+                  "skillIndex": 1,
+                  "skillIndexDesc": "スキル1"
+                }
+              },
+              {
+                "type": 3,
+                "title": "飛剣",
+                "attributeDesc": "攻撃速度増加が「敵に命中すると発動」から「スキル発動時」に変更\r\n追加強化通常攻撃：二連撃を3回発動\r\n最初に命中した敵に対しての追加ダメージが「クリティカルヒット確定の魔法ダメージ」に変更\r\n移動速度減少効果が命中したすべてのターゲットへ変更\r\n基本ダメージ：\r\n調整前：220（スキルLv.ごとに+44）（+物理攻撃の65％）の物理ダメージを与える。最初に命中した敵には1.5倍のダメージを与える\r\n調整後：250（スキルLv.ごとに+50）（+追加物理攻撃の80％）の物理ダメージを与える。最初に命中した敵には追加で100（スキルLv.ごとに+20）（+追加物理攻撃の30％）の魔法ダメージを与える（必ずクリティカルヒットになる）\r\n移動速度減少：\r\n調整前：最初に命中した敵の移動速度を1.5秒間、50％減少させる\r\n調整後：命中したすべての敵の移動速度を1.5秒間、30％（スキルLv.ごとに+6％）減少させる\r\n攻撃速度とクリティカル率ボーナス：\r\n調整前：敵に命中すると攻撃速度25％増加、クリティカル率10％増加\r\n調整後：スキルを発動すると攻撃速度40％（スキルLv.ごとに+8％）増加（最大2スタックまで）。クリティカル率ボーナスは無し\r\n強化通常攻撃：\r\nスキル発動後、二連撃を3回発動できる\r\n第一撃：30（スキルLv.ごとに+6）（+追加物理攻撃の10％）の物理ダメージを与える\r\n第二撃：30（スキルLv.ごとに+6）（+追加物理攻撃の10％）の魔法ダメージを与える（必ずクリティカルヒットになる）",
+                "preEquipInfo": [],
+                "heroSkillInfo": {
+                  "skillId": 64620,
+                  "skillName": "飛剣",
+                  "skillIcon": "https://camp.honorofkings.com/Global/Common/UGUI/SystemRes/902_HeroSkillIcon/64620.png",
+                  "skillDesc": "指定方向に<color=#fa863a>ダメージ</color>を与え、<color=#50c1eb>移動速度を減少</color>させる。命中すると<color=#6fc075>攻撃速度</color>と<color=#6fc075>クリティカル率</color>が増加する。",
+                  "skillIndex": 2,
+                  "skillIndexDesc": "スキル2"
+                }
+              },
+              {
+                "type": 3,
+                "title": "暗殺剣",
+                "attributeDesc": "刻印付与中に与えたダメージに基づくHP回復を刻印終了時から即回復に変更\r\n通常攻撃によるスキル1と2のクールダウン短縮効果を、刻印を付与したターゲットから任意のユニットに変更\r\n基本ダメージ：\r\n調整前：400（スキルLv.ごとに+200）（+物理攻撃の90％）の物理ダメージを与える\r\n調整後：450（スキルLv.ごとに+225）（+追加物理攻撃の150％）の物理ダメージを与える\r\nHP回復：\r\n調整前：刻印付与中に与えたダメージの35％のHPを刻印終了時に回復\r\n調整後：刻印付与中に与えたダメージの12.5％（スキルLv.ごとに+6.25％）のHPを即座に回復する（非ヒーローユニットの場合は半減）\r\n通常攻撃被ダメージ軽減：\r\n調整前：発動中、敵ヒーローからの通常攻撃ダメージを50％軽減\r\n調整後：発動中、敵ヒーローからの通常攻撃ダメージを15％（スキルLv.ごとに+7.5％）軽減\r\nクールダウン短縮：\r\n調整前：通常攻撃が刻印を付与したユニットに命中すると、スキル1、2のクールダウンを1秒間短縮する\r\n調整後：通常攻撃が任意のユニットに命中すると、スキル1、2のクールダウンを10％短縮する",
+                "preEquipInfo": [],
+                "heroSkillInfo": {
+                  "skillId": 64630,
+                  "skillName": "暗殺剣",
+                  "skillIcon": "https://camp.honorofkings.com/Global/Common/UGUI/SystemRes/902_HeroSkillIcon/64630.png",
+                  "skillDesc": "ターゲットに向かって<color=#6fc075>ジャンプ</color>し、<color=#fa863a>ダメージ</color>を与える。\n一定時間内にターゲットを撃破すると、スキルのクールダウンを<color=#ffce49>リセット</color>する。",
+                  "skillIndex": 3,
+                  "skillIndexDesc": "奥義"
+                }
+              }
+            ]
+          }
+        },
+        {
           "seasonId": "12",
           "seasonName": "S12",
           "versionName": "20251017",
@@ -15961,7 +16587,7 @@
                   "skillId": 64610,
                   "skillName": "旋風刃",
                   "skillIcon": "https://camp.honorofkings.com/Global/Common/UGUI/SystemRes/902_HeroSkillIcon/64610.png",
-                  "skillDesc": "周囲に<color=#ff6600>ダメージ</color>を与える。さらに<color=#6bc872>シールド</color>を獲得し、その間<color=#6bc872>移動速度が増加</color>する。",
+                  "skillDesc": "周囲に<color=#fa863a>ダメージ</color>を与える。さらに<color=#6fc075>シールド</color>を獲得し、その間<color=#6fc075>移動速度が増加</color>する。",
                   "skillIndex": 1,
                   "skillIndexDesc": "スキル1"
                 }
@@ -15975,7 +16601,7 @@
                   "skillId": 64630,
                   "skillName": "暗殺剣",
                   "skillIcon": "https://camp.honorofkings.com/Global/Common/UGUI/SystemRes/902_HeroSkillIcon/64630.png",
-                  "skillDesc": "指定したターゲットに向かって<color=#6bc872>ジャンプ</color>し、<color=#ff6600>ダメージ</color>を与える。\n一定時間内にターゲットを撃破すると、スキルクールダウンを<color=#ffc834>リセット</color>する。",
+                  "skillDesc": "ターゲットに向かって<color=#6fc075>ジャンプ</color>し、<color=#fa863a>ダメージ</color>を与える。\n一定時間内にターゲットを撃破すると、スキルのクールダウンを<color=#ffce49>リセット</color>する。",
                   "skillIndex": 3,
                   "skillIndexDesc": "奥義"
                 }
@@ -16010,7 +16636,7 @@
                   "skillId": 64630,
                   "skillName": "暗殺剣",
                   "skillIcon": "https://camp.honorofkings.com/Global/Common/UGUI/SystemRes/902_HeroSkillIcon/64630.png",
-                  "skillDesc": "指定したターゲットに向かって<color=#6bc872>ジャンプ</color>し、<color=#ff6600>ダメージ</color>を与える。\n一定時間内にターゲットを撃破すると、スキルクールダウンを<color=#ffc834>リセット</color>する。",
+                  "skillDesc": "ターゲットに向かって<color=#6fc075>ジャンプ</color>し、<color=#fa863a>ダメージ</color>を与える。\n一定時間内にターゲットを撃破すると、スキルのクールダウンを<color=#ffce49>リセット</color>する。",
                   "skillIndex": 3,
                   "skillIndexDesc": "奥義"
                 }
